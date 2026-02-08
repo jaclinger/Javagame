@@ -4,7 +4,7 @@ Legends of the Console is a simple text-based RPG game written in Java. Players 
 
 ## Instructions for Build and Use
 
-[Software Demo](Put_Your_Video_Link_Here)
+(https://youtu.be/diSaQD3HvOw)
 
 Steps to build and/or run the software:
 
